@@ -1,0 +1,9 @@
+{% extends "base.html" %}{% block content %}
+<h1>Остатки на складе</h1>
+<div class="panel">Товаров: <b>{{ items|length }}</b> Единиц: <b>{{ items|sum(attribute='quantity') }}</b> На сумму: <b>{{ '%.2f'|format(total) }} ₽</b> Заканчиваются: <b>{{ items|selectattr('quantity','lt',limit)|list|length }}</b></div>
+<p><a href="/report.csv">Скачать для Excel (CSV)</a></p>
+<div class="panel"><table><tr><th>Артикул</th><th>Название</th><th>Кол-во</th><th>Сумма, ₽</th></tr>
+{% for p in items %}<tr class="{{ 'low' if p.quantity < limit }}"><td>{{ p.sku }}</td><td>{{ p.name }}</td><td>{{ p.quantity }}</td><td>{{ '%.2f'|format(p.quantity * p.price) }}</td></tr>
+{% else %}<tr><td colspan="4">Товаров пока нет.</td></tr>{% endfor %}
+</table></div>
+{% endblock %}

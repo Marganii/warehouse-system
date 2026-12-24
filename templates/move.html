@@ -1,0 +1,8 @@
+{% extends "base.html" %}{% block content %}
+<h1>{{ title }}</h1>
+<form class="panel" method="post">
+ <label>Товар<select name="pid" required>{% for p in items %}<option value="{{ p.id }}">{{ p.name }} (остаток {{ p.quantity }})</option>{% endfor %}</select></label>
+ <label>Количество<input name="count" type="number" min="1" required></label>
+ <button>Провести</button>
+</form>
+{% endblock %}

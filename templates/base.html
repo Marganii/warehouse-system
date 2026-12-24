@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Складской учёт</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}"></head>
+<body>
+<nav><strong>Склад</strong>
+<a href="/">📦 Номенклатура</a><a href="/move/income">📥 Приход</a><a href="/move/expense">📤 Расход</a><a href="/journal">📋 Журнал операций</a><a href="/report">📊 Остатки</a></nav>
+<main>
+{% for m in get_flashed_messages() %}<p class="msg" role="status">{{ m }}</p>{% endfor %}
+{% block content %}{% endblock %}
+</main></body></html>

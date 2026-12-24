@@ -1,0 +1,7 @@
+{% extends "base.html" %}{% block content %}
+<h1>Журнал операций</h1>
+<div class="panel"><table><tr><th>Дата</th><th>Операция</th><th>Товар</th><th>Кол-во</th></tr>
+{% for r in rows %}<tr><td>{{ r.created }}</td><td>{{ r.kind }}</td><td>{{ r.product }}</td><td>{{ r.quantity }}</td></tr>
+{% else %}<tr><td colspan="4">Операций пока нет.</td></tr>{% endfor %}
+</table></div>
+{% endblock %}

@@ -1,0 +1,38 @@
+:root{--bg:#f3f5fa;--card:#fff;--text:#172033;--line:#e3e7f0;--accent:#3457d5;--side:#131c33}
+*{box-sizing:border-box}
+body{margin:0;display:flex;min-height:100vh;font:15px/1.5 -apple-system,BlinkMacSystemFont,sans-serif;background:var(--bg);color:var(--text)}
+nav{width:220px;flex-shrink:0;background:var(--side);color:#fff;padding:24px 16px;display:flex;flex-direction:column;gap:6px}
+nav strong{font-size:22px;margin:0 10px 18px}
+nav a{color:#c9d2ea;text-decoration:none;padding:10px 12px;border-radius:10px}
+nav a:hover{background:#26335a;color:#fff}
+main{flex:1;min-width:0;padding:32px;max-width:1200px}
+h1{margin:0 0 20px;font-size:28px}
+.panel{display:flex;flex-wrap:wrap;gap:12px;background:var(--card);padding:20px;border:1px solid var(--line);border-radius:14px;margin:0 0 20px;box-shadow:0 6px 20px #172a5a0f;overflow-x:auto}
+label{font-size:13px;color:#5b667e}
+input{display:block;margin-top:4px;padding:10px 12px;font:inherit;border:1px solid #cdd4e3;border-radius:9px}
+input:focus{outline:3px solid #3457d540;border-color:var(--accent)}
+button{align-self:end;padding:10px 18px;border:0;border-radius:9px;background:var(--accent);color:#fff;font:inherit;cursor:pointer}
+button:hover{filter:brightness(1.1)}
+table{width:100%;border-collapse:collapse}
+th,td{padding:12px;text-align:left;border-bottom:1px solid var(--line)}
+th{font-size:13px;color:#5b667e}
+tbody tr:hover{background:#f5f7ff}
+td a{text-decoration:none;margin-right:6px}
+td form{display:inline}
+td button{padding:5px 9px;background:#eef1f8}
+.low,tbody tr.low:hover{background:#fff3cd}
+.msg{background:#e5ebff;border-left:4px solid var(--accent);padding:10px 14px;border-radius:8px}
+@media(max-width:700px){body{flex-direction:column}nav{width:auto}main{padding:16px}}
+
+:root{--bg:#101a17;--card:#1c2d27;--side:#0b1411;--accent:#15803d;--text:#e5f5ec;--line:#355147}
+nav{background:var(--side)}
+nav a:hover{background:var(--accent);color:#fff}
+label,th{color:#a0bcb0}
+input,select{background:var(--bg);color:var(--text);border-color:var(--line)}
+input:focus{outline:2px solid var(--accent)}
+tbody tr:hover{background:var(--bg)}
+td button{background:var(--line);color:var(--text)}
+main a{color:var(--text)}
+.msg{background:var(--card);color:var(--text)}
+.low,tbody tr.low:hover{background:#fff3cd;color:#493718}
+.low a{color:#493718}
